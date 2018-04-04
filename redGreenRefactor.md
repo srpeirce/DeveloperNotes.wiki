@@ -1,6 +1,6 @@
 # Red, Green, Refactor
 
-Strategy used for [Test Driven Development (TDD)](testDrivenDevelopment)
+Strategy used for [Test Driven Development (TDD)](tddAndBdd)
 
 ## Red
 
