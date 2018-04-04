@@ -4,11 +4,11 @@
 
 ### Architecture
 
-* [Monolith](SoftwareDevelopment/Architecture/Monolith)
-* [Microservices](SoftwareDevelopment/Architecture/Microservices)
+* [Monolith](Monolith)
+* [Microservices](Microservices)
 
 ### Testing
 
-* [Tdd/Bdd](SoftwareDevelopment/Testing/TddAndBdd)
-* [Red, Green, Refactor](SoftwareDevelopment/Testing/RedGreenRefactor)
-* [Gherkin (Given, When, Then](SoftwareDevelopment/Testing/Gherkin)
+* [Tdd/Bdd](TddAndBdd)
+* [Red, Green, Refactor](RedGreenRefactor)
+* [Gherkin (Given, When, Then](Gherkin)
