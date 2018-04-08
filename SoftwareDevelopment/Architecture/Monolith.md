@@ -1,6 +1,6 @@
 # The Monolith
 
-This is a single application, often split into multiple layers which may include:
+This is usually a single application located in a single repository, often split into multiple layers which may include:
 
 - UI
 - Infrastructure
@@ -8,16 +8,31 @@ This is a single application, often split into multiple layers which may include
 - Domain
 - Data Access
 
-This may be the correct approach when there is:
+Many applications start their lives as a monolith, often split apart as the application and complexity increases.
+
+I have found working with monoliths great in
 
 - A small team
 - A simple application
 
-However, most of us have experienced the pain caused by a single application growing into a large, complex beast, with a growing team trying to manage it.
+## Benefits of a Monolith
 
-Here are some of the issues that I have experienced:
+A monolith does provide some benefits which include:
 
-## Performance issues
+- Simple build/deployment pipelines
+- Simple to manage scaling...you only have to worry about scaling the monolith and not tens or hundreds of microservices
+- It can make development simple - you only have to make changes in a single code base
+
+It's often a good idea to start an application as a monolith, only splitting it apart when it's needed. It's a good idea to architect it in a way that you can split it out later if you need to.
+
+## Problems of a Monolith
+
+Most of us have experienced the pain caused by a single application growing into a large, complex beast. It becomes even more
+as more developers are trying to work on it.
+
+IHere are some of the issues that I have experienced as a monolith has grown. If you are experiencing these issues, then maybe it's time to think about splitting the monolith up.
+
+### Performance issues
 
 Monoliths can be difficult to scale out (add more instances), and will often be scaled up (add more resources)
 
@@ -27,19 +42,19 @@ Monoliths can be difficult to scale out (add more instances), and will often be 
   - You might need 100x instances to cope with images…but it would be too costly to scale the entire application 100x
 - Usually use 1 shared database, that can get bogged down causing system wide performance issues
 
-## Contamination across domains/bounded contexts
+### Contamination across domains/bounded contexts
 
 Over time it's easy for a monolithic applications to become a big ball of mud filled with spaghetti code…this often happens when the business is demanding new features/tweaks all the time and not allowing developers to keep their house in order. Eventually you reach the point where the code is so complex and difficult to understand, new features are very slow and difficult to add. It then becomes very difficult to refactor and re-architect code to be more maintainable.
 
 - It's easy to re-use code that "sounds the same" but will actually be used for a different purpose
-- This can cause bugs due to unexpected behaviours
+- This can cause bugs due to unexpected behaviors
 - This can lead to classes being used for multiple purposes across bounded contexts…a couple extra properties here, a couple extra methods thee, leading to difficult to maintain, error prone code.
   - Using a method that already exists for a different bounded context might sound good, but then if the original creators of the method change the functionality it will now break your code.
     - DRY (Don't Repeat Yourself) can be overused - if 2 teams manage their own Customer class then they can evolve at their own rate. If it is shared between 2 teams then all of a sudden they might need to liaise for every change that is made or risk breaking each others code.
     - Shared Kernel is the place for shared code…you know that if it's there and you need to make changes, you will need to talk to some other teams.
 - A large application often has a single shared database, this means it's easy for parts of the system to pull data that perhaps it shouldn't be using or not necessarily understand.
 
-## Slow to deliver value
+### Slow to deliver value
 
 - If there is a change in the system, it may be difficult to understand any impact/side-effects resulting in large regression cycles
 - Multiple teams will likely be working on the application simultaneously, leading to

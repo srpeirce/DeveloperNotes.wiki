@@ -17,17 +17,25 @@ I have heard people say that "BDD is TDD done right".
 
 ### TDD Fail :/
 
-A dev follows TDD, they write some beautiful code...all is good! Unfortunately the dev misunderstood the requirements and has actually built the wrong thing.
+Imagine this scenario...
 
-If the tests you are writing aren't 
+- A developer has adopted TDD and writes some awesome code
+- They've done a great job, after all all the tests are now passing
+- THey push the code to the repository, and it gets built and deployed...AWESOME!!!
+
+Unfortunately the dev misunderstood the requirements and has actually built the wrong thing.
+
+Your code is only as good as the tests you write, and if your tests don't test the correct thing then you are going to find yourself in some bother.
 
 ### So how does BDD help
 
-Instead of requirements documents or lengthy acceptance criteria, the business (BA/Product owner?) works with the devs and QAs to come up with some acceptance criteria that follows the "Given, When, Then" syntax (aka gherkin syntax).
+Instead of requirements documents or lengthy acceptance criteria, the business (BA/Product owner?) works with the devs and QAs to come up with some acceptance criteria collaboratively.
 
-The developers then use these tests as the basis of their automation tests, and the QAs use these as the basis of their test cases or exploratory testing.
+The acceptance criteria is written in the ["Given, When, Then" gherkin syntax](Gherkin).
 
-Because they were written by the different disciplines together, everybody has the same understanding.
+The developers use these tests as the basis of their automated tests, and the QAs use these as the basis of their test cases/exploratory testing.
+
+Because the acceptance criteria was written collaboratively by the different disciplines, we are much more likely to build and test the correct thing.
 
 ### Outside-in testing
 
