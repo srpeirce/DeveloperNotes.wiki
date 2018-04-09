@@ -2,13 +2,18 @@
 
 Uncle Bob says that architecture and design are the same thing in his `Clean Architecture` book :-)
 
+## The concerns of architecture
+
+- Function - software doing stuff
+- Separation of components - how different parts of software and teams work together
+- Data management - How applications save/return/transfer data
+
 ## What is good architecture
 
 The measure of good architecture is the how much effort is required to meet the business requirements over time.
 
-If the effort is low and stays low overtime, then the architecture is good.
-
-If the effort grows with each new release, then the architecture is bad!
+- If the effort is low and stays low overtime, then the architecture is good.
+- If the effort grows with each new release, then the architecture is bad!
 
 > Goal of good architecture is to build a system that minimises effort, and maximises productivity.
 
@@ -61,7 +66,7 @@ If we neglect the structure then we will eventually render the software useless.
 
 We provide *value* by delivering software that makes or saves stakeholders money.
 
-Many programmers think there job is to deliver features and fix bugs...**they are wrong!!!**
+Many programmers think there job is only to deliver features and fix bugs...**they are wrong!!!**
 
 ### Structure
 
@@ -95,12 +100,6 @@ All parts of the business are fighting for what they think is best for the compa
 > This is especially important for architects as that's their job :P
 
 If architecture comes last, changes will become horrendous, this means we have failed! :-(
-
-## The concerns of architecture
-
-- Function - software doing stuff
-- Separation of components - how different parts of software and teams work together
-- Data management - How applications save/return/transfer data
 
 ## Useful Resources
 
