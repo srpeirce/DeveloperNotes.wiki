@@ -18,3 +18,7 @@
 * [TDD/BDD](TddAndBdd)
 * [Red, Green, Refactor](RedGreenRefactor)
 * [Gherkin (Given, When, Then](Gherkin)
+
+### SEO
+
+* [SEO](SEO)
