@@ -49,45 +49,6 @@ Each microservice should be relatively simple. This means it's a lot easier to p
 Don't have to use the same language for each microservice. Maybe some parts make more sense in node or Python than Dotnet.
 
 ### Decentralised Data
-=======
-
-## Organisation and teams
-
-- Microservices should be organised around business, not technology stack.
-  - We want to own full verticals, not have specialised database team, etc.
-- Teams should own the apps for their lifetime...not just for a project.
-
-## Benefits of microservices
-
-### Performance
-
-- Microservices can be scaled out independently of one another
-  - If you have a specific bottleneck (such as image preparation) you can scale that independently of your other microservices.
-- You could theoretically scale out infinitely to meet any demand
-- There are a number of ways to configure auto-scaling, dependent on hosting, if you are using containers, etc.
-
-### Reliability
-
-By having more instances, and the ability to create/delete new instances of your app quickly you have much better reliability and robustness in your application.
-
-### Independently deployable
-
-Microservices can be deployed independently, meaning we can much more easily understand the scope and remove large regression cycles. Continuous Delivery or Continuous Deployment are much easier in the microservice world.
-
-### Decoupled - Parallelize development
-
-Microservices should be decoupled from one another, this means that different teams should be able to work on them independently without issue.
-
-### Simple
-
-Each microservice should be relatively simple. This means it's a lot easier to pick-up and start working on something, without having to understand a huge monolith.
-
-### Decentralised Governance
-
-> Use the right tool for the right job
-Don't have to use the same language for each microservice. Maybe some parts make more sense in node or Python than Dotnet.
-
-### Decentralised Data
 
 Instead of a single database, each microservice is responsible for it's own data store. This means it can select an appropriate store (whether it's a SQL or NoSQL...or something else).
 
@@ -111,4 +72,4 @@ By introducing microservices, you are inherently introducing additional complexi
 
 ## Useful references
 
-- https://martinfowler.com/articles/microservices.html
+- [Microservices - Martin Fowler](https://martinfowler.com/articles/microservices.html)
