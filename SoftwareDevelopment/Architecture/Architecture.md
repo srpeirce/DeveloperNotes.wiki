@@ -72,7 +72,7 @@ Many programmers think there job is only to deliver features and fix bugs...**th
 
 We provide *value* by making sure our software is actually soft...it should be easy to change when stakeholders add new requirements or change their mind.
 
-The difficulty to implement the change should be of proportion to the *scope* of the change, and not to the *shape* of the change.
+The effort to implement a change should be of proportion to the *scope* of the change, and not to the *shape* of the change.
 
 The difference between *scope* and *shape* that drives up the cost of development.
 
