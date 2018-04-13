@@ -11,6 +11,10 @@
 ### Programming
 
 * [Structured Programming](StructuredProgramming)
+* [Patterns](Patterns)
+* [AntiPatterns](AntiPatterns)
+* [CodeSmells](CodeSmells)
+* [SOLID Principles](SOLID)
 
 ### Testing
 
