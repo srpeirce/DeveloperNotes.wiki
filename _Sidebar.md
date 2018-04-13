@@ -23,6 +23,11 @@
 * [Red, Green, Refactor](RedGreenRefactor)
 * [Gherkin (Given, When, Then](Gherkin)
 
+### Performance
+
+* [Performance](Performance)
+* [Performance Testing](PerformanceTesting)
+
 ### SEO
 
 * [SEO](SEO)
