@@ -4,6 +4,8 @@ One danger us performance tuning too early. We want to write clean and maintaina
 
 If we understand where the bottlenecks are we can look at from fixing each one in turn.
 
+![Performance Tuning Cycle](PerformanceTuning.png)
+
 ## Dotnet performance tuning
 
 - Use async and await so server not blocked

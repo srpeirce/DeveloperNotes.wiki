@@ -64,7 +64,7 @@ This is s a code smell...you should think about splitting the interfaces. Here a
 
 ## Dependency Inversion Principle (DIP)
 
-Instead of our high level classes depending on the low level, we reverse this.
+Instead of our high level classes depending on the low level, they should instead depend upon abstractions...low level then depend ong the higher levels (hence the use of the word *inversion*).
 
 E.g. we have domain level service called `OrderService`. This needs to save data to the database...instead of referencing the `Data Access Layer` directly, it will instead reference a `IOrderRepository` that is at the domain level.
 
