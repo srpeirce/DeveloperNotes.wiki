@@ -12,4 +12,4 @@ At the edges we have adaptors for input and output. E.g. we might have a WebAPI 
 
 ## References 
 
-Implementing Domain Driven Design - Vince Vaughn
+Implementing Domain Driven Design - Vince Vaughn    
