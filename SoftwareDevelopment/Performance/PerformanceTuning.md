@@ -2,7 +2,15 @@
 
 One danger us performance tuning too early. We want to write clean and maintainable code and tune later when we understand the bottlenecks.
 
+## Make sure we understand the bottlenecks
+
 If we understand where the bottlenecks are we can look at from fixing each one in turn.
+
+e.g. is the problem with the download/upload speed, have we hit the maximun number of collections, is there a peice of code that is inefficient, etc. etc.
+
+We may record stats, which makes us realise we need to record stats elsewhere to identify the true bottlenecks. This might be an iterative process.
+
+Once we understand the problem we can try and improve it, comparing stats after the change to see if there is the expected improvement.
 
 ![Performance Tuning Cycle](PerformanceTuning.png)
 
