@@ -41,12 +41,56 @@ Because the acceptance criteria was written collaboratively by the different dis
 
 Todo.
 
-## Types of tests
+## TDD Skepticism
 
-### Unit tests
+### "It's going to slow us down"
 
-### Intergration tests
+It will take time, but how else are we going to check our work? Run the application, make a change, run the application? THen there will be the manual QA ontop of that.
 
-### Service tests
+Also, how can we be sure that we haven't broken anything if we don't have all these tests.
+
+### "It's going to double our effort"
+
+** Confidence in the code we are writing and confidence to refactor **
+
+We are more likely to catch issues sooner, stopping wasted effort.
+
+This approach will minimise wasted effort of building the wrong thing, and our apis will be designed to how we want them to be used rather than as an afterthought.
+
+A bi-product of TDD is having a suite of tests that will prove that we haven't broken anything (regression).
+
+We will unlikely have repeat bugs for the same reason, sa we will have a test when they are discovered.
+
+It should also stop us over complicating designs and focus on business value.
+
+### "Do we really need to write tests first? Even for trivial things?"
+
+It's useful to practice, over time it will become muscle memory. I'm not saying test auto-properties etc.
+
+If we have tests for simple scenarios then it is much easier to add/amend in the future. It's easy to ommit tests for a few simple changes, but these simple changes can build up over time into a complex mess.
+
+### "Writing the 'minimal code' to make the test pass is a waste of time.
+
+We will initially keep our solutions simple.
+
+Pain Driven Development is the art of not fixing something until it becomes a pain. This is where the refactor step comes in.
+
+Deferring decisions until we have more information rather than speculating for future changes means we are more likely to make the correct decisions.
+
+### "Why are we jumping through all these hoops?"
+
+We are professionals. We want to keep a claen codebase where we are confident to make changes in timely manner without introducing regression defects.
+
+We have worked in projects with brittle tests
+Every small change, we need to change 50 broken unit tests
+
+It’s not intuitive – it feels very backwards
+It is difficult and will take practice
+
+### "We already write tests...just not TDD"
+
+Writing tests after the production code is written is generally more difficult and time consuming. You will probably find issues and possibly have to make more code changes than if you had just written the test to begin with.
+By ommitting the `Red` step you risk writing tests that don't prove anything.
+You also risk writing tests for the code you have written, as opposed to the problem you are trying to solve.
 
 ## Useful resources
