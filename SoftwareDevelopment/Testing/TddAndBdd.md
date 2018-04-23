@@ -93,4 +93,11 @@ Writing tests after the production code is written is generally more difficult a
 By ommitting the `Red` step you risk writing tests that don't prove anything.
 You also risk writing tests for the code you have written, as opposed to the problem you are trying to solve.
 
+## Unit test to test 1 concept - fail for 1 reason
+
+> "[...] you test one logical CONCEPT per test. you can have multiple asserts on the same *object*. they will usually be the same concept being tested."
+Roy Osherove
+https://softwareengineering.stackexchange.com/questions/7823/is-it-ok-to-have-multiple-asserts-in-a-single-unit-test
+
+
 ## Useful resources
