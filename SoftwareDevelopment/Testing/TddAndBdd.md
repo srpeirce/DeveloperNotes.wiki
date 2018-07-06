@@ -37,10 +37,6 @@ The developers use these tests as the basis of their automated tests, and the QA
 
 Because the acceptance criteria was written collaboratively by the different disciplines, we are much more likely to build and test the correct thing.
 
-### Outside-in testing
-
-Todo.
-
 ## TDD Skepticism
 
 ### "It's going to slow us down"
@@ -50,6 +46,8 @@ It will take time, but how else are we going to check our work? Run the applicat
 Also, how can we be sure that we haven't broken anything if we don't have all these tests.
 
 ### "It's going to double our effort"
+
+We have all seen TDD done badly, 1 test to 1 class...every change to a class means we have to fix multiple tests. This is not how it should be done!
 
 ** Confidence in the code we are writing and confidence to refactor **
 
@@ -87,11 +85,17 @@ Every small change, we need to change 50 broken unit tests
 It’s not intuitive – it feels very backwards
 It is difficult and will take practice
 
-### "We already write tests...just not TDD"
+The benefits of TDD is from writing the tests first. All the things we have mentioned…
+ - Desigining API
+ - KISS
+Stopping false positives
+Time saved running app
+Writing tests after the production code is written is generally more difficult and time consuming. 
+- Make changes to code to make it testable
+Tests more likely to test implementation than the desired behaviours
 
-Writing tests after the production code is written is generally more difficult and time consuming. You will probably find issues and possibly have to make more code changes than if you had just written the test to begin with.
 By ommitting the `Red` step you risk writing tests that don't prove anything.
-You also risk writing tests for the code you have written, as opposed to the problem you are trying to solve.
+
 
 ## Unit test to test 1 concept - fail for 1 reason
 
@@ -99,5 +103,24 @@ You also risk writing tests for the code you have written, as opposed to the pro
 Roy Osherove
 https://softwareengineering.stackexchange.com/questions/7823/is-it-ok-to-have-multiple-asserts-in-a-single-unit-test
 
+## Test for the negative first
+
+Make sure we test for negative scenarios first. Things like exception checking, before writing the good code.
+
+## How to test...what level?
+
+### Back to front testing (bottom up)
+
+Test at data access layers and work your way back up to user interface layers. 
+This might be most comfortable for those who think in a database first way - I don't like this approach personally.
+
+### Front to back testing (ourside in)
+
+Start at the UI layers and work way down to data access layers
+
+### Inside out testing
+
+Start testing in the business layers, working way out to boundaries of the system.
 
 ## Useful resources
+Practical Test-Driven Development using C# 7
