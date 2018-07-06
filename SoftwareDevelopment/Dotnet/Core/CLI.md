@@ -1,23 +1,23 @@
-# Command Line Interface
+# Dotnet CLI — New Solution with WebAPI and XUnit
 
-This is a useful tool for dotnet core.
-`dotnet --help` 
+This is a note/cheatsheet to my future self (and anybody who stumbles across this) on how to create a solution in dotnet core, and reference projects correctly.
 
-Example commands to bootstrap a web API project...
+This is the complete set of commands to
+  - Create a solution
+  - Create a web api project
+  - Create an xunit test project, and add reference to the web api project
+  - Update the solution with references to all projects
+  - Run the tests
 
-`dotnet new --help` <--- Lists templates
+> Example using bash shell on windows 10
 
-`dotnet new <template> -n <name>`
-
-`dotnet new <template> -o <directory>`
-
-## Example
 
 Create a solution:
 ```
 Srpei@DESKTOP-N2B8ALM MINGW64 /c/code/Learning
 $ dotnet new sln -o MyProject
-
+```
+```
 The template "Solution File" was created successfully.
 ```
 
@@ -32,7 +32,9 @@ Create webapi project:
 ```
 Srpei@DESKTOP-N2B8ALM MINGW64 /c/code/Learning/MyProject
 $ dotnet new webapi -o src/MyProject.Api
+```
 
+```
 The template "ASP.NET Core Web API" was created successfully.
 This template contains technologies from parties other than Microsoft, see https://aka.ms/template-3pn for details.
 
@@ -51,7 +53,9 @@ Create a test project:
 ```
 Srpei@DESKTOP-N2B8ALM MINGW64 /c/code/Learning/MyProject
 $ dotnet new xunit -o test/MyProject.Api.Tests
+```
 
+```
 The template "xUnit Test Project" was created successfully.
 
 Processing post-creation actions...
@@ -68,7 +72,11 @@ Restore succeeded.
 Add reference from MyProject.Api.Tests to MyProject.Api:
 ```
 Srpei@DESKTOP-N2B8ALM MINGW64 /c/code/Learning/MyProject
-$ dotnet add test/MyProject.Api.Tests/MyProject.Api.Tests.csproj reference src/MyProject.Api/MyProject.Api.csproj
+$ dotnet add 
+```
+
+```
+test/MyProject.Api.Tests/MyProject.Api.Tests.csproj reference src/MyProject.Api/MyProject.Api.csproj
 
 Reference `..\..\src\MyProject.Api\MyProject.Api.csproj` added to the project.
 ```
@@ -77,7 +85,9 @@ Add project references to the solution
 ```
 Srpei@DESKTOP-N2B8ALM MINGW64 /c/code/Learning/MyProject
 $ dotnet sln add **/*/*.csproj
+```
 
+```
 Project `src\MyProject.Api\MyProject.Api.csproj` added to the solution.
 Project `test\MyProject.Api.Tests\MyProject.Api.Tests.csproj` added to the solution.
 ```
@@ -86,7 +96,9 @@ Run tests:
 ```
 Srpei@DESKTOP-N2B8ALM MINGW64 /c/code/Learning/MyProject
 $ dotnet test test/**
+```
 
+```
 Build started, please wait...
 Build completed.
 
