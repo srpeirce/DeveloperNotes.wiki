@@ -1,4 +1,4 @@
-# Dotnet CLI — New Solution with WebAPI and XUnit
+# cd
 
 This is a note/cheatsheet to my future self (and anybody who stumbles across this) on how to create a solution in dotnet core, and reference projects correctly.
 

@@ -21,6 +21,7 @@
 
 #### Core
 * [CLI](CLI)
+* [CLI-UsefulTools](CLI-UsefulTools)
 
 ### Programming
 
