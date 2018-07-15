@@ -26,6 +26,11 @@
 #### Asp .net Core
 
 * [Kestrel](Kestrel)
+* [Middleware](Middleware)
+* [Routing](Routing)
+* [Model Binding](ModelBinding)
+* [Validate a model](ValidateModel)
+* [Web API](WebAPI)
 
 ### Programming
 
