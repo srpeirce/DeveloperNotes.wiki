@@ -31,6 +31,7 @@
 * [Model Binding](ModelBinding)
 * [Validate a model](ValidateModel)
 * [Web API](WebAPI)
+* [Authorization](Authorization)
 
 ### Programming
 
