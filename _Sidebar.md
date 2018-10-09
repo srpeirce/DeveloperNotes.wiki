@@ -1,4 +1,6 @@
 # Menu
+## Resources
+* [Podcasts](Podcasts)
 
 ## Software Development
 
