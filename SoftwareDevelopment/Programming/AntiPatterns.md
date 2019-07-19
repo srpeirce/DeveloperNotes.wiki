@@ -1,6 +1,10 @@
 # Anti-Patterns
 
-Anti patterns are "patterns" that aren't actually good practice, and may in-fact be detrimental to your code or make it difficult to change code in the future,
+Anti patterns are "patterns" that aren't actually good practice, and may in-fact be detrimental to your code or make it difficult to change code in the future.
+
+## Lava Pattern
+Good explanation here:
+https://lostechies.com/jimmybogard/2015/01/15/combating-the-lava-layer-anti-pattern-with-rolling-refactoring/
 
 ## Service Locator Anti-Pattern
 
